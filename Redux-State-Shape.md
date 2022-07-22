@@ -1,6 +1,6 @@
+# General structure of the redux state shape for features.
 
-
-# Spots
+## Spots
 ```js
 {
     spotId: {
@@ -20,7 +20,7 @@
 }
 ```
 
-# Bookings
+## Bookings
 ```js
 {
     bookingId: {
