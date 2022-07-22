@@ -1,3 +1,5 @@
+# General structure of the redux state shape for features.
+
 # Spots
 ```js
 {
