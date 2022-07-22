@@ -24,6 +24,9 @@
     bookingId: {
         bookingId,
         spotId,
+        userId,
+        stateDate,
+        endDate,
         Spot: {
             spotId,
             ownerId,
@@ -36,10 +39,7 @@
             name,
             price,
             previewImage
-        },
-        userId,
-        stateDate,
-        endDate
+        }
     }
 }
 ```
