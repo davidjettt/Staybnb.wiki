@@ -58,3 +58,14 @@
     }
 }
 ```
+## Images
+```js
+{
+    imageId: {
+        imageId,
+        spotId,
+        reviewId,
+        url
+    }
+}
+```
