@@ -1,6 +1,6 @@
 1. Spots 
-2. Bookings 
-3. Reviews
+2. Reviews
+3. Bookings
 4. Images (upload and delete from spots and reviews)
 
 
