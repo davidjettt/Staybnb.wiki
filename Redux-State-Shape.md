@@ -1,4 +1,5 @@
 # Spots
+```js
 {
     spotId: {
         spotId,
@@ -15,8 +16,10 @@
         previewImage
     }
 }
+```
 
 # Bookings
+```js
 {
     bookingId: {
         bookingId,
@@ -39,3 +42,4 @@
         endDate
     }
 }
+```
