@@ -20,6 +20,18 @@
 }
 ```
 
+```js
+{
+    reviewId: {
+        reviewId,
+        userId,
+        spotId,
+        review,
+        starrs
+    }
+}
+```
+
 ## Bookings
 ```js
 {
