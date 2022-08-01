@@ -8,6 +8,18 @@
 6. Spots Search
 
 ## User Authentication
--- Users are able to sign up as a new user or login as an existing user by successfully submitting forms with proper information.
--- Errors will appear to the user from submission of a bad request.
+* Users are able to sign up as a new user or login as an existing user by successfully submitting forms with proper information.
+*  Errors will appear to the user from submission of a bad request.
+
+## Spots
+* Users without authentication will be allowed to view a list of spots and select a spot with more details, such as pricing and reviews.
+* Authenticated users will have access to create a new spot and update an existing one by correctly filling out a form. Bad requests will throw an error to the user for correction. 
+* Logged in users will also have access to delete spots that they own.
+* Logged in users are able to view only the spots that they own.
+
+## Reviews
+* Authenticated users will have access to create a review and update an existing one by submitting a form. Bad requests will throw an error to the user for correction. 
+* Logged in users can also delete their reviews. 
+* Logged in users can view all of their reviews on one page and can also update or delete them on that same page.
+
 
