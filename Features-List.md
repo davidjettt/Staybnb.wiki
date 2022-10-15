@@ -1,7 +1,7 @@
 1. Spots 
 2. Reviews
 3. Bookings
-4. Images (upload and delete from spots and reviews)
+4. Images (upload and delete from spots)
 
 
 5. Google Maps
@@ -22,4 +22,12 @@
 * Logged in users can also delete their reviews. 
 * Logged in users can view all of their reviews on one page and can also update or delete them on that same page.
 
+## Bookings
+* Authenticated users will be able to create a booking for a spot by selecting available dates on a calendar. 
+* Authenticated users will be able to view their past and upcoming bookings.
+* Authenticated users will be able to update an upcoming booking.
+* Authenticated users will be able to only be able to delete a booking that hasn't taken place yet.
 
+## Images
+* Authenticated users will be able to upload images from their computer.
+* Authenticated users will be able to delete images that have been uploaded. 
