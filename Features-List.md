@@ -31,3 +31,6 @@
 ## Images
 * Authenticated users will be able to upload images from their computer.
 * Authenticated users will be able to delete images that have been uploaded. 
+
+## Google Maps
+* Authenticated users will be able to enter the latitude and longitude when creating a spot. When a user goes to that spot's page, the user will be able to see the location of the spot on a map. 
