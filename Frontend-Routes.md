@@ -13,5 +13,5 @@
 ## '/your-spots'
 * Page that lists all the current user's spots.
 
-## '/your-reviews'
-* Page that lists all the current user's reviews. 
+## '/your-bookings'
+* Page that lists all the current user's past and upcoming bookings. 
